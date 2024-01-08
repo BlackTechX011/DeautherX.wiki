@@ -30,5 +30,8 @@ Neither the ESP8266, nor its SDK was meant or built for such purposes. **Bugs ca
 **Use it only against your own networks and devices!**  
 Please check the legal regulations in your country before using it.  
 We don't take any responsibility for what you do with this program. 
+#### About me 
+Hi, I’m @BlackTechX
+[youtube.com/@BlackTechX_](https://www.youtube.com/@BlackTechX_), a passionate self-taught Powerful Ethical Hacker and C,C++,JS,Shell and Python developer and a freelance software engineer from india.
 
 _________
