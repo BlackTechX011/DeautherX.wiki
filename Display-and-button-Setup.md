@@ -64,6 +64,7 @@ By default, the LED on GPIO 16 (NodeMCU onboard LED) and the LED on GPIO 2 (ESP-
 | UP | GPIO 14 (D5) |
 | Down | GPIO 12 (D6) |
 | A | GPIO 13 (D7) |
+| B | GPIO 2 (D4) |
 
 | NEOPIXEL LED | GPIO |
 | ------ | ---- |
