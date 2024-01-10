@@ -1,11 +1,11 @@
 ---
 # Installation
-1. Get a .bin file for your board from [deautherX GitHub](https://github.com/BlackTechX011/DeautherX)
-2. Open NodeMCU Flasher Tool
-3. Connect your ESP8266 board via USB
-4. Click Connect and select the serial port of your ESP
-5. Select your Deauther .bin file in `config` Tab
-6. Click Flash
+- visit [blacktechx011.github.io/DeautherX_Web_Tools/](https://blacktechx011.github.io/DeautherX_Web_Tools/)
+- Select your esp8266 boad
+- Select display type
+- Connect your ESP8266 board via USB
+- Click Connect and Select the serial port of your ESP
+- on Device Dashboard Click on install
 
 ## Finding the correct port
 
@@ -22,7 +22,7 @@ Or maybe you're missing the drivers for your device:
 
 ## Alternative Tools
 
-NodeMCU Flasher tool is not the only software you can use to flash your ESP8266: 
+my web tool is not the only software you can use to flash your ESP8266: 
 - [esptool](https://github.com/espressif/esptool)
 - [ESP flash download tools](https://www.espressif.com/en/support/download/other-tools)
 - [esptool-gui](https://github.com/Rodmg/esptool-gui)
