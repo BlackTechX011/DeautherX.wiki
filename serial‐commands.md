@@ -1,5 +1,6 @@
 ___
 # serial-commands
+You can use my [deautherX web tools](https://github.com/BlackTechX011/DeautherX_Web_Tools/) for serial-commands.
 ## HELP
 `help`  
 Prints a list with all commands.  
